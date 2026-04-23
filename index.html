@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Usuarios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Menú lateral -->
+  <div class="sidebar">
+    <h2>Menú</h2>
+    <a href="#">Dashboard</a>
+    <a href="#">Pedidos</a>
+    <a href="#">Usuarios</a>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="main-content">
+    <!-- Encabezado -->
+    <div class="header">
+      <span>Gestión de Usuarios</span>
+      <div>
+        <a href="#">Inicio</a>
+        <a href="#">Perfil</a>
+        <a href="#">Configuración</a>
+      </div>
+    </div>
+
+    <!-- Formulario de registro -->
+    <div class="form-container">
+      <h3>Registrar Usuario</h3>
+      <form>
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+        </div>
+        <div class="form-group">
+          <label for="apellido">Apellido</label>
+          <input type="text" id="apellido" name="apellido" placeholder="Ingrese su apellido" required>
+        </div>
+        <div class="form-group">
+          <label for="correo">Correo Electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="Ingrese su correo" required>
+        </div>
+        <div class="form-group">
+          <label for="rol">Rol</label>
+          <select id="rol" name="rol" required>
+            <option value="">Seleccione un rol</option>
+            <option value="admin">Administrador</option>
+            <option value="editor">Editor</option>
+            <option value="viewer">Visualizador</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <button type="submit">Registrar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
